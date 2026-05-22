@@ -1,6 +1,6 @@
 {
   "name": "biome-plugin-relay",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Relay-oriented Biome linter plugins based on ideas from [relayjs/eslint-plugin-relay](https://github.com/relayjs/eslint-plugin-relay).",
   "files": [
     "plugins",
