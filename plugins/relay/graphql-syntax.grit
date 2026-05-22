@@ -1,0 +1,33 @@
+engine biome(1.0)
+language js(typescript, jsx)
+
+or {
+    `graphql\`query { $selection }\`` as $template where {
+        register_diagnostic(
+            span = $template,
+            message = "Relay operation names are required. Use `query <Name>` instead of an anonymous `query`.",
+            severity = "warn"
+        )
+    },
+    `graphql\`mutation { $selection }\`` as $template where {
+        register_diagnostic(
+            span = $template,
+            message = "Relay operation names are required. Use `mutation <Name>` instead of an anonymous `mutation`.",
+            severity = "warn"
+        )
+    },
+    `graphql\`subscription { $selection }\`` as $template where {
+        register_diagnostic(
+            span = $template,
+            message = "Relay operation names are required. Use `subscription <Name>` instead of an anonymous `subscription`.",
+            severity = "warn"
+        )
+    },
+    `graphql\`{ $selection }\`` as $template where {
+        register_diagnostic(
+            span = $template,
+            message = "GraphQL definitions in `graphql` template literals must start with `fragment`, `query`, `mutation`, or `subscription`.",
+            severity = "warn"
+        )
+    }
+}

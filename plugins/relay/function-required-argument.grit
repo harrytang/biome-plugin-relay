@@ -1,0 +1,19 @@
+engine biome(1.0)
+language js(typescript, jsx)
+
+or {
+    `readInlineData()` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `readInlineData` function.",
+            severity = "warn"
+        )
+    },
+    `readInlineData($fragment)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `readInlineData` function.",
+            severity = "warn"
+        )
+    }
+}

@@ -1,0 +1,68 @@
+engine biome(1.0)
+language js(typescript, jsx)
+
+or {
+    `useQuery($query)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "The `useQuery` hook should be used with an explicit generated Typescript type, e.g.: useQuery<FooQuery>(...).",
+            severity = "warn"
+        )
+    },
+    `useLazyLoadQuery($query)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "The `useLazyLoadQuery` hook should be used with an explicit generated Typescript type, e.g.: useLazyLoadQuery<FooQuery>(...).",
+            severity = "warn"
+        )
+    },
+    `useMutation($mutation)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "The `useMutation` hook should be used with an explicit generated Typescript type, e.g.: useMutation<FooMutation>(...).",
+            severity = "warn"
+        )
+    },
+    `commitMutation($environment, $config)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "The `commitMutation` function should be used with an explicit generated Typescript type, e.g.: commitMutation<FooMutation>(...).",
+            severity = "warn"
+        )
+    },
+    `requestSubscription($environment, $config)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "The `requestSubscription` function should be used with an explicit generated Typescript type, e.g.: requestSubscription<FooSubscription>(...).",
+            severity = "warn"
+        )
+    },
+    `usePaginationFragment($fragment)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "The `usePaginationFragment` hook should be used with an explicit generated Typescript type, e.g.: usePaginationFragment<PaginationQuery>(...).",
+            severity = "warn"
+        )
+    },
+    `useBlockingPaginationFragment($fragment)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "The `useBlockingPaginationFragment` hook should be used with an explicit generated Typescript type, e.g.: useBlockingPaginationFragment<PaginationQuery>(...).",
+            severity = "warn"
+        )
+    },
+    `useLegacyPaginationFragment($fragment)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "The `useLegacyPaginationFragment` hook should be used with an explicit generated Typescript type, e.g.: useLegacyPaginationFragment<PaginationQuery>(...).",
+            severity = "warn"
+        )
+    },
+    `useRefetchableFragment($fragment)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "The `useRefetchableFragment` hook should be used with an explicit generated Typescript type, e.g.: useRefetchableFragment<RefetchableQuery>(...).",
+            severity = "warn"
+        )
+    }
+}

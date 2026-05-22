@@ -1,0 +1,15 @@
+node_modules/
+.pnpm-store/
+
+# Build and publish artifacts
+*.tgz
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS/editor noise
+.DS_Store
+.vscode/

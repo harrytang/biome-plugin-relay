@@ -1,0 +1,10 @@
+engine biome(1.0)
+language js(typescript, jsx)
+
+`graphql\`fragment $fragmentName on $type { ...$spread }\`` as $template where {
+    register_diagnostic(
+        span = $template,
+        message = "This fragment spread should be colocated with a direct import of the module that defines the spread fragment.",
+        severity = "warn"
+    )
+}

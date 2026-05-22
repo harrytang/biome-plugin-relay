@@ -1,0 +1,19 @@
+engine biome(1.0)
+language js(typescript, jsx)
+
+or {
+    `"%future added value"` as $value where {
+        register_diagnostic(
+            span = $value,
+            message = "Do not use `%future added value`. It represents any potential enum value that might be added by the server in the future.",
+            severity = "warn"
+        )
+    },
+    `'%future added value'` as $value where {
+        register_diagnostic(
+            span = $value,
+            message = "Do not use `%future added value`. It represents any potential enum value that might be added by the server in the future.",
+            severity = "warn"
+        )
+    }
+}

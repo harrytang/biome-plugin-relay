@@ -1,0 +1,79 @@
+engine biome(1.0)
+language js(typescript, jsx)
+
+or {
+    `useFragment()` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `useFragment` hook.",
+            severity = "warn"
+        )
+    },
+    `useFragment($fragment)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `useFragment` hook.",
+            severity = "warn"
+        )
+    },
+
+    `usePaginationFragment()` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `usePaginationFragment` hook.",
+            severity = "warn"
+        )
+    },
+    `usePaginationFragment($fragment)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `usePaginationFragment` hook.",
+            severity = "warn"
+        )
+    },
+
+    `useBlockingPaginationFragment()` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `useBlockingPaginationFragment` hook.",
+            severity = "warn"
+        )
+    },
+    `useBlockingPaginationFragment($fragment)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `useBlockingPaginationFragment` hook.",
+            severity = "warn"
+        )
+    },
+
+    `useLegacyPaginationFragment()` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `useLegacyPaginationFragment` hook.",
+            severity = "warn"
+        )
+    },
+    `useLegacyPaginationFragment($fragment)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `useLegacyPaginationFragment` hook.",
+            severity = "warn"
+        )
+    },
+
+    `useRefetchableFragment()` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `useRefetchableFragment` hook.",
+            severity = "warn"
+        )
+    },
+    `useRefetchableFragment($fragment)` as $call where {
+        register_diagnostic(
+            span = $call,
+            message = "A fragment reference should be passed to the `useRefetchableFragment` hook.",
+            severity = "warn"
+        )
+    }
+}

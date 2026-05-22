@@ -1,0 +1,42 @@
+{
+  "name": "biome-plugin-relay",
+  "version": "1.0.0",
+  "description": "Relay-oriented Biome linter plugins based on ideas from [relayjs/eslint-plugin-relay](https://github.com/relayjs/eslint-plugin-relay).",
+  "files": [
+    "plugins",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "pack:check": "pnpm pack --pack-destination .",
+    "publish:public": "pnpm publish --access public",
+    "release:patch": "pnpm version patch && git push && git push --tags",
+    "release:minor": "pnpm version minor && git push && git push --tags",
+    "release:major": "pnpm version major && git push && git push --tags"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harrytang/biome-plugin-relay.git"
+  },
+  "keywords": [
+    "biome",
+    "relay",
+    "grit",
+    "graphql",
+    "linter"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/harrytang/biome-plugin-relay/issues"
+  },
+  "homepage": "https://github.com/harrytang/biome-plugin-relay#readme",
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.15"
+  }
+}

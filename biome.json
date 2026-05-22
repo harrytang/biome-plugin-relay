@@ -1,0 +1,16 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.4.15/schema.json",
+	"linter": {
+		"enabled": true
+	},
+	"plugins": [
+		"./plugins/relay/graphql-syntax.grit",
+		"./plugins/relay/graphql-naming.grit",
+		"./plugins/relay/generated-typescript-types.grit",
+		"./plugins/relay/function-required-argument.grit",
+		"./plugins/relay/hook-required-argument.grit",
+		"./plugins/relay/no-future-added-value.grit",
+		"./plugins/relay/unused-fields.grit",
+		"./plugins/relay/must-colocate-fragment-spreads.grit"
+	]
+}

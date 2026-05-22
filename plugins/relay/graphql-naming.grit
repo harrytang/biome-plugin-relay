@@ -1,0 +1,33 @@
+engine biome(1.0)
+language js(typescript, jsx)
+
+or {
+    `graphql\`fragment $fragmentName on $type { $body }\`` as $template where {
+        register_diagnostic(
+            span = $template,
+            message = "Relay fragment names should follow `Module_prop` naming conventions (for example `MyComponent_user`).",
+            severity = "warn"
+        )
+    },
+    `graphql\`query $queryName { $body }\`` as $template where {
+        register_diagnostic(
+            span = $template,
+            message = "Relay query names should follow module-oriented naming conventions (for example `MyComponentQuery`).",
+            severity = "warn"
+        )
+    },
+    `graphql\`mutation $mutationName { $body }\`` as $template where {
+        register_diagnostic(
+            span = $template,
+            message = "Relay mutation names should follow module-oriented naming conventions (for example `MyComponentMutation`).",
+            severity = "warn"
+        )
+    },
+    `graphql\`subscription $subscriptionName { $body }\`` as $template where {
+        register_diagnostic(
+            span = $template,
+            message = "Relay subscription names should follow module-oriented naming conventions (for example `MyComponentSubscription`).",
+            severity = "warn"
+        )
+    }
+}

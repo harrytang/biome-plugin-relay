@@ -1,0 +1,10 @@
+engine biome(1.0)
+language js(typescript, jsx)
+
+`graphql\`fragment $fragmentName on $type { $field }\`` as $template where {
+    register_diagnostic(
+        span = $template,
+        message = "This fragment may include fields that are not used directly in this module. Relay recommends colocating data usage and queried fields.",
+        severity = "warn"
+    )
+}
