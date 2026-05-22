@@ -13,6 +13,8 @@
     "lint": "biome lint .",
     "format": "biome format --write .",
     "pack:check": "pnpm pack --pack-destination .",
+    "publish:script": "bash ./scripts/publish.sh",
+    "publish:dry-run": "bash ./scripts/publish.sh patch --dry-run",
     "publish:public": "pnpm publish --access public",
     "release:patch": "pnpm version patch && git push && git push --tags",
     "release:minor": "pnpm version minor && git push && git push --tags",

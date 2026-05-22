@@ -79,6 +79,18 @@ See [plugins/relay/README.md](plugins/relay/README.md) for details.
 
 ## Publish and release
 
+One-command flow:
+
+```bash
+pnpm run publish:script
+```
+
+Dry run flow:
+
+```bash
+pnpm run publish:dry-run
+```
+
 1. Validate the repo:
 
 ```bash
